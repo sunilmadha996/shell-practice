@@ -13,4 +13,4 @@ print_total_time
 #Result:
 #----------
 # sh time.sh
-# [INFO] Script executed in  5 seconds
+# [INFO] Script executed in  5 seconds,In your script, $SECONDS is a special Bash variable. Bash automatically tracks how many seconds have elapsed since the current shell started.
