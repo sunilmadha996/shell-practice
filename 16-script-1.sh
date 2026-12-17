@@ -12,3 +12,9 @@ echo "PID of script-1: $$"
 # PID of script-2: 4712
 
 source ./17-script-2.sh
+
+# sh 16-script-1.sh
+# Country: INDIA
+# PID of script-1: 6225
+# I am in: INDIA
+# PID of script-2: 6225
