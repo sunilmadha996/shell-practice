@@ -1,6 +1,6 @@
 #!/bin/bash
 
-SECONDS=0
+#SECONDS=0
 
 sleep 5
 
@@ -9,3 +9,8 @@ print_total_time(){
 }
 
 print_total_time
+
+#Result:
+#----------
+# sh time.sh
+# [INFO] Script executed in  5 seconds
