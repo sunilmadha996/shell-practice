@@ -17,7 +17,7 @@ fi
 echo "Scanning $SOURCE_DIR for log files older than 14 days"
 FILES=$(find $SOURCE_DIR -name "*.log" -type f -mtime +$DAYS)
 
-echo "$FILES"
+#echo "$FILES" # prints the files
 
 if [ -z "$FILES" ]; then
     echo "No log files older than 14 days found"
