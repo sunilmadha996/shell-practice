@@ -32,4 +32,4 @@ do
 done <<< "$FILES"
 
 # < -> for file
-# <<< -> variable
+# <<< -> variable / command output as input
