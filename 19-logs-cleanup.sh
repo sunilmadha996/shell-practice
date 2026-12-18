@@ -11,5 +11,7 @@ fi
 
 if [ -d "$SOURCE_DIR" ]; then #  -d is used to check directory exist status in shell, it will be true if dir exist
     echo "ERROR:: Directory: $SOURCE_DIR does not exist"
+else
+    echo "no dir"    
     exit 1
 fi
