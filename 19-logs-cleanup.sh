@@ -9,9 +9,7 @@ if [ -z "$SOURCE_DIR" ]; then #-z flag returns true if the string length is 0. i
     exit 1
 fi 
 
-if [ -d "$SOURCE_DIR" ]; then #  -d is used to check directory exist status in shell, it will be true if dir exist
+if [! -d "$SOURCE_DIR" ]; then #  -d is used to check directory exist status in shell, it will be true if dir exist. if ! means opp to it if condition works if dir not exist.
     echo "ERROR:: Directory: $SOURCE_DIR does not exist"
-else
-    echo "no dir"    
     exit 1
 fi
