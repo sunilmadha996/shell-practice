@@ -27,3 +27,4 @@ if [ -z "$FILES" ]; then
     exit 0
 fi
 
+echo"$FILES"
