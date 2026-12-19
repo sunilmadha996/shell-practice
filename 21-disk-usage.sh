@@ -2,8 +2,7 @@
 
 DISK_USAGE=$( df -hT | grep -v Filesystem )
 
-while
+while IFS= read -r File
 do
-    IFS= read -r File
     echo "$File"
 done <<< $DISK_USAGE
