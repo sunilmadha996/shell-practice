@@ -36,3 +36,15 @@ TIMESTAMP=$(date +%Y-%m-%d-%H-%M-%S)
 ARCHIEVE_FILE="$DEST_DIR/logs-archieve-$TIMESTAMP.tar.gz"
 
 tar -czvf $ARCHIEVE_FILE $FILES
+
+if [ $? -eq 0 ]; then
+    echo "files archieval is success, deleting the files."
+    while IFS= read -r FILE
+    do
+        rm -f $FILE
+        echo "deleted file: $FILE."
+    done <<< "$FILES"
+else
+    echo "ERROR:: Archieval is failed"
+    exit 1
+fi
