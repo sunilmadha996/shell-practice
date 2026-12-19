@@ -28,7 +28,7 @@ if [ -z "$FILES" ]; then
     exit 0
 fi
 
-while IFS = read -r file
+while IFS= read -r file
 do
     echo "$file"
 done <<< "$FILES"
