@@ -20,7 +20,7 @@ if [ ! -d $DEST_DIR ]; then
     exit 1
 fi
 
-FILES=(find "$SOURCE_DIR" -name "*.log" -type f -mtime +$DAYS) 
+FILES=$(find "$SOURCE_DIR" -name "*.log" -type f -mtime +$DAYS) 
 #echo "$FILES"
 
 if [ -z "$FILES" ]; then
