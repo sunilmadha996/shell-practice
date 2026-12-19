@@ -21,14 +21,18 @@ if [ ! -d $DEST_DIR ]; then
 fi
 
 FILES=$(find "$SOURCE_DIR" -name "*.log" -type f -mtime +$DAYS) 
-#echo "$FILES"
 
 if [ -z "$FILES" ]; then
     echo " no files found older than 14 days"
     exit 0
 fi
 
-while IFS= read -r file
-do
-    echo "$file"
-done <<< "$FILES"
+# while IFS= read -r File
+# do
+#     echo "$File"
+# done <<< "$FILES"
+
+TIMESTAMP=$(date +%Y-%m-%d-%H-%M-%S)
+
+ARCHIEVE_FILE= "$DEST_DIR/logs-archieve-$TIMESTAMP.tar.gz"
+tar -czvf  $ARCHIEVE_FILE  $FILES
